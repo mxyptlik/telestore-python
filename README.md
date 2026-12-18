@@ -30,10 +30,10 @@ Files are private by default. The SDK is synchronous, depends on `requests` and 
 python -m pip install telestore
 ```
 
-To pin the current release, use `telestore==0.2.2`. The same wheel, a source archive and SHA-256 checksums are attached to the [v0.2.2 GitHub release](https://github.com/mxyptlik/telestore-python/releases/tag/v0.2.2):
+To pin the current release, use `telestore==0.2.3`. The same wheel, a source archive and SHA-256 checksums are attached to the [v0.2.3 GitHub release](https://github.com/mxyptlik/telestore-python/releases/tag/v0.2.3):
 
 ```bash
-python -m pip install "https://github.com/mxyptlik/telestore-python/releases/download/v0.2.2/telestore-0.2.2-py3-none-any.whl"
+python -m pip install "https://github.com/mxyptlik/telestore-python/releases/download/v0.2.3/telestore-0.2.3-py3-none-any.whl"
 ```
 
 To install from a checkout, run `python -m pip install .` in this repository, or `python -m pip install ./sdk/python` from the server repository.
